@@ -294,6 +294,8 @@ And then, click on the icon to run `eclpise-jee`
 ![igamt-user-test](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/850-hl7-igamt-user-test.png)
 ![igamt-check](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/860-hl7-igamt-check.png)
 
+## Uninstalling IGAMT on MacOSX
+
 ```
 $ brew services stop mongodb-community@4.2
 $ brew uninstall mongodb-community@4.2
