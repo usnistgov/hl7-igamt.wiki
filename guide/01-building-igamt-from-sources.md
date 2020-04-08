@@ -200,6 +200,12 @@ And then, click on the icon to run `eclpise-jee`
 #### 1. Select the workspace directory and press the _Launch_ Button.
 ![IDE-launcher](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/110-IDE-launcher.png)
 
+![marketplace](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/121-marketplace.png)
+![marketplace-go](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/122-marketplace-go.png)
+![marketplace-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/123-marketplace-install.png)
+![marketplace-confirm](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/124-marketplace-confirm.png)
+![marketplace-wait](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/125-marketplace-wait.png)
+
 #### 2. Close the _Welcome_ screen as shown below:
 ![welcome](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/120-welcome.png)
 
@@ -211,50 +217,33 @@ And then, click on the icon to run `eclpise-jee`
 
 #### 5. Use the _Browser_ button to select the github repository for TCAMT.
 ![maven-browser](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/150-maven-browser.png)
-![project_open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/160-project_open.png)
 
-#### 6. Make sure all projects are selected and press the _Finish_ button.
-![import-maven-project](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/170-import-maven-project.png)
-
-#### 7. Check _Status Bar_ and wait for it.
-![wait-status-bar](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/180-wait-status-bar.png)
-
-#### 8. Choose _7 Maven Install_ in the `Project`->`Run As`
-![maven-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/190-maven-install.png)
-
-#### 9. Make sure every project is _SUCCESS_.
-![check-maven-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/200-check-maven-install.png)
-
-#### 10. Click the link in the _Server_ tab to start configuring _Tomcat_.
-![server-tab](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/210-server-tab.png)
-
-#### 11. Select _Tomcat v9.0 Server_ and Press the _Next_ Button.
-![new-server-next](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/220-new-server-next.png)
-
-#### 12. Use the _Browser_ button to specify where _Tomcat_ is installed.
-![tomcat-brower](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/230-tomcat-brower.png)
-![tomcat-open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/240-tomcat-open.png)
-![tomcat-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/250-tomcat-finish.png)
-
-#### 13. Right clink on the added _Tomcat v9.0 Server at localhost_ and select _Add and Remove_ Button.
-![add-remove-server](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/260-add-remove-server.png)
-
-#### 14. Move _tcamt-list-controller_ to the right to configure them on the server.
-![add-server](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/270-add-server.png)
-![add-server-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/280-add-server-finish.png)
-
-#### 15. Start _Tomcat_ Server
-![start-server](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/290-start-server.png)
-![check-server](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/300-check-server.png)
-
-#### 16. Go to _http://localhost:8080/tcamt_ using your web browser.
-![connect-to-server](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/310-connect-to-server.png)
-
-#### 17. Login with Username _tcamt_ and Password _Q1w2e3r4_.
-![login](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/320-login.png)
-
-#### 18. If your development environment is installed properly, _Test Plans_ are displayed as follows.
-![check-ui](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/330-check-ui.png)
+![auth-open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/510-hl7-auth-open.png)
+![auyth-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/520-hl7-auyth-finish.png)
+![igamt-open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/530-hl7-igamt-open.png)
+![igamt-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/540-hl7-igamt-finish.png)
+![status-bar-wait](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/550-status-bar-wait.png)
+![auth-maven-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/560-hl7-auth-maven-install.png)
+![auth-success](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/670-hl7-auth-success.png)
+![auth-utils-spring-boot](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/680-hl7-auth-utils-spring-boot.png)
+![auth-util-generate-keys-run](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/690-hl7-auth-util-generate-keys-run.png)
+![auth-utils-generate-key-terminated](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/700-hl7-auth-utils-generate-key-terminated.png)
+![auth-utils-keyPair-property](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/710-hl7-auth-utils-keyPair-property.png)
+![auth-utils-keypar-location](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/720-hl7-auth-utils-keypar-location.png)
+![auth-application-yml-change](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/730-hl7-auth-application-yml-change.png)
+![igamt-application-yml-change](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/740-hl7-igamt-application-yml-change.png)
+![auth-spring-boot](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/750-hl7-auth-spring-boot.png)
+![auth-spring-boot-App](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/760-hl7-auth-spring-boot-App.png)
+![auth-spring-boot-App-Started](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/770-hl7-auth-spring-boot-App-Started.png)
+![igamt-maven-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/780-hl7-igamt-maven-install.png)
+![igamt-maven-install-check](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/790-hl7-igamt-maven-install-check.png)
+![igamt-spring-boot](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/800-hl7-igamt-spring-boot.png)
+![igamt-spring-bootstrap](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/810-hl7-igamt-spring-bootstrap.png)
+![igamt-server-start](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/820-hl7-igamt-server-start.png)
+![igamt-client](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/830-hl7-igamt-client.png)
+![igamt-login](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/840-hl7-igamt-login.png)
+![igamt-user-test](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/850-hl7-igamt-user-test.png)
+![igamt-check](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/860-hl7-igamt-check.png)
 
 ```
 $ brew services stop mongodb-community@4.2
