@@ -68,7 +68,6 @@ Git clone.
 ```
 $ git clone https://github.com/usnistgov/hl7-auth.git
 $ cd hl7-auth
-$ git checkout develop
 
 $ git clone https://github.com/usnistgov/hl7-igamt.git
 $ cd hl7-igamt
@@ -174,9 +173,29 @@ The following is the single command required to install Eclipse IDE on macOS usi
 $ brew cask install eclipse-jee
 ```
 
+Application log directory should be created before starting server.
+
+```
+$ sudo mkdir -p /var/log/hl7-auth
+$ sudo chown acetcom:acetcom /var/log/hl7-auth
+$ sudo mkdir -p /var/log/hl7-igamt
+$ sudo chown acetcom:acetcom /var/log/hl7-igamt
+```
+
 ## Start building IGAMT from the source code
 
-First, click on the icon to run `eclpise-jee`
+#### 0. Prerequisite
+
+Application log directory should be created before starting server.
+
+```
+$ sudo mkdir -p /var/log/hl7-auth
+$ sudo chown acetcom:acetcom /var/log/hl7-auth
+$ sudo mkdir -p /var/log/hl7-igamt
+$ sudo chown acetcom:acetcom /var/log/hl7-igamt
+```
+
+And then, click on the icon to run `eclpise-jee`
 
 #### 1. Select the workspace directory and press the _Launch_ Button.
 ![IDE-launcher](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/110-IDE-launcher.png)
