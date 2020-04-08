@@ -173,15 +173,6 @@ The following is the single command required to install Eclipse IDE on macOS usi
 $ brew cask install eclipse-jee
 ```
 
-Application log directory should be created before starting server.
-
-```
-$ sudo mkdir -p /var/log/hl7-auth
-$ sudo chown acetcom:acetcom /var/log/hl7-auth
-$ sudo mkdir -p /var/log/hl7-igamt
-$ sudo chown acetcom:acetcom /var/log/hl7-igamt
-```
-
 ## Start building IGAMT from the source code
 
 #### 0. Prerequisite
@@ -225,14 +216,14 @@ And then, click on the icon to run `eclpise-jee`
 #### 9. On Import Window, select _Existing Maven Project_.
 ![existing-maven-project](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/140-existing-maven-project.png)
 
-#### 10. Use the _Browser_ button to select the github repository for TCAMT.
+#### 10. Use the _Browser_ button to select the github repository for IGAMT.
 ![maven-browser](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/150-maven-browser.png)
 
 #### 11. Open __hl7-auth__ project
 ![auth-open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/510-hl7-auth-open.png)
 ![auyth-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/520-hl7-auyth-finish.png)
 
-#### 12. Open __hl7-igamt project
+#### 12. Open __hl7-igamt__ project
 ![igamt-open](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/530-hl7-igamt-open.png)
 ![igamt-finish](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/540-hl7-igamt-finish.png)
 
@@ -284,7 +275,7 @@ And then, click on the icon to run `eclpise-jee`
 #### 27. Make sure _BootstrapApplication_ server is successfully started
 ![igamt-server-start](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/820-hl7-igamt-server-start.png)
 
-#### 28. Go to _http://localhost:4200 using your web browser.
+#### 28. Go to __http://localhost:4200__ using your web browser.
 ![igamt-client](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/830-hl7-igamt-client.png)
 
 #### 29. Login with Username _robnist_ and Password _Q1w2e3r4_.
