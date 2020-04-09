@@ -247,41 +247,42 @@ And then, click on the icon to run `eclpise-jee`
 ![auth-utils-keyPair-property](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/710-hl7-auth-utils-keyPair-property.png)
 ![auth-utils-keypar-location](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/720-hl7-auth-utils-keypar-location.png)
 
-#### 19. Change keypairs directory defined in application.yml in both auth and bootstrp projects.
+#### 19. Change PRIVATE key directory defined in application.yml in auth project.
 ![auth-application-yml-change](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/730-hl7-auth-application-yml-change.png)
+#### 20. Change PUBLIC key directory defined in application.yml in bootstrap project.
 ![igamt-application-yml-change](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/740-hl7-igamt-application-yml-change.png)
 
-#### 20. Choose _Spring Boot App_ in `auth` project.
+#### 21. Choose _Spring Boot App_ in `auth` project.
 ![auth-spring-boot](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/750-hl7-auth-spring-boot.png)
 
-#### 21. Select _App_ and press _OK_ Button.
+#### 22. Select _App_ and press _OK_ Button.
 ![auth-spring-boot-App](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/760-hl7-auth-spring-boot-App.png)
 
-#### 22. Make sure _App_ server is successfully started
+#### 23. Make sure _App_ server is successfully started
 ![auth-spring-boot-App-Started](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/770-hl7-auth-spring-boot-App-Started.png)
 
-#### 23. Choose _5 Maven Install_ in `hl7-igamt` project.
+#### 24. Choose _5 Maven Install_ in `hl7-igamt` project.
 ![igamt-maven-install](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/780-hl7-igamt-maven-install.png)
 
-#### 24. Make sure every project is _SUCCESS_.
+#### 25. Make sure every project is _SUCCESS_.
 ![igamt-maven-install-check](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/790-hl7-igamt-maven-install-check.png)
 
-#### 25. Choose _Spring Boot App_ in `bootstrap` project.
+#### 26. Choose _Spring Boot App_ in `bootstrap` project.
 ![igamt-spring-boot](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/800-hl7-igamt-spring-boot.png)
 
-#### 26. Select _BootstrapApplication_ and press _OK_ Button.
+#### 27. Select _BootstrapApplication_ and press _OK_ Button.
 ![igamt-spring-bootstrap](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/810-hl7-igamt-spring-bootstrap.png)
 
-#### 27. Make sure _BootstrapApplication_ server is successfully started
+#### 28. Make sure _BootstrapApplication_ server is successfully started
 ![igamt-server-start](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/820-hl7-igamt-server-start.png)
 
-#### 28. Go to __http://localhost:4200__ using your web browser.
+#### 29. Go to __http://localhost:4200__ using your web browser.
 ![igamt-client](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/830-hl7-igamt-client.png)
 
-#### 29. Login with Username _robnist_ and Password _Q1w2e3r4_.
+#### 30. Login with Username _robnist_ and Password _Q1w2e3r4_.
 ![igamt-login](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/840-hl7-igamt-login.png)
 
-#### 30. If your development environment is installed properly, _User's IG Documents_ are displayed as follows.
+#### 31. If your development environment is installed properly, _User's IG Documents_ are displayed as follows.
 ![igamt-user-test](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/850-hl7-igamt-user-test.png)
 ![igamt-check](https://raw.githubusercontent.com/wiki/usnistgov/hl7-igamt/images/eclipse/860-hl7-igamt-check.png)
 
